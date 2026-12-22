@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="A community archive for the Unstable SMP story. Explore videos by timeline, protagonist and story arc.">
+  <title>Unstable Archive — The Story, Unfolded</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-purple"></div><div class="ambient ambient-green"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Unstable Archive home">
+      <img src="assets/uu-logo.webp" alt="UU logo">
+      <span>UNSTABLE<span class="brand-muted"> ARCHIVE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#timeline">Timeline</a>
+      <a class="nav-link" href="#protagonists">Protagonists</a>
+    </nav>
+    <a class="top-cta" href="#timeline">Explore archive <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE COMMUNITY STORY ARCHIVE</div>
+        <h1>EVERY STORY.<br><span>EVERY PERSPECTIVE.</span></h1>
+        <p class="hero-description">Follow the Unstable SMP story through the videos, choices and perspectives that shaped it.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#timeline">Explore the timeline <span>→</span></a>
+          <a class="button button-quiet" href="#protagonists">Browse protagonists</a>
+        </div>
+        <div class="hero-note"><span class="note-mark">✦</span> An independent fan-made archive. Not affiliated with the creators.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-art-frame"><img src="assets/uu-logo.webp" alt="Glowing voxel UU emblem"></div>
+        <div class="art-caption"><span>U / U</span><span>FOUR PERSPECTIVES · ONE STORY</span></div>
+      </div>
+    </section>
+
+    <section class="wrap quick-stats" aria-label="Archive overview">
+      <div><strong id="videoCount">0</strong><span>ARCHIVED VIDEOS</span></div>
+      <div><strong id="arcCount">0</strong><span>STORY ARCS</span></div>
+      <div><strong>04</strong><span>PROTAGONISTS</span></div>
+      <div class="stats-status"><i></i><span>COMMUNITY ARCHIVE · DIRECT VIDEO LINKS</span></div>
+    </section>
+
+    <section class="section wrap" id="protagonists">
+      <div class="section-heading">
+        <div><div class="eyebrow">CHOOSE A PERSPECTIVE</div><h2>THE PROTAGONISTS</h2></div>
+        <p>One story, seen from different sides.</p>
+      </div>
+      <div class="character-grid">
+        <button class="character-card wemmbu" data-character="Wemmbu">
+          <span class="character-index">01 / PURPLE</span><span class="character-symbol">W</span>
+          <span class="character-name">WEMMBU</span><span class="character-action">View videos <b>↗</b></span>
+        </button>
+        <button class="character-card parrot" data-character="Parrot">
+          <span class="character-index">02 / GREEN</span><span class="character-symbol">P</span>
+          <span class="character-name">PARROT</span><span class="character-action">View videos <b>↗</b></span>
+        </button>
+        <button class="character-card flame" data-character="FlameFrags">
+          <span class="character-index">03 / RED</span><span class="character-symbol">F</span>
+          <span class="character-name">FLAME</span><span class="character-action">View videos <b>↗</b></span>
+        </button>
+        <button class="character-card spoke" data-character="Spoke">
+          <span class="character-index">04 / MONOCHROME</span><span class="character-symbol">S</span>
+          <span class="character-name">SPOKE</span><span class="character-action">View videos <b>↗</b></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="wrap">
+        <div class="section-heading timeline-heading">
+          <div><div class="eyebrow">FOLLOW THE STORY</div><h2>THE ARCHIVE</h2><p class="browse-description" id="browseDescription">STORYLINE · ARC BY ARC</p></div>
+          <div class="view-switch" role="group" aria-label="Card layout">
+            <button class="view-button active" data-view="timeline">Compact</button>
+            <button class="view-button" data-view="grid">Grid</button>
+          </div>
+        </div>
+        <div class="browse-switch" role="group" aria-label="Choose how to browse">
+          <button class="browse-mode" data-mode="protagonists" aria-pressed="false"><span>01</span> PROTAGONISTS</button>
+          <button class="browse-mode active" data-mode="storyline" aria-pressed="true"><span>02</span> STORYLINE / ARCS</button>
+          <button class="browse-mode" data-mode="posts" aria-pressed="false"><span>03</span> POSTS / ALL VIDEOS</button>
+        </div>
+        <div class="archive-tools">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search videos, arcs or creators…" autocomplete="off"><kbd> / </kbd></label>
+          <select id="characterFilter" aria-label="Filter by protagonist">
+            <option value="all">All protagonists</option><option>Wemmbu</option><option>Parrot</option><option>FlameFrags</option><option>Spoke</option>
+          </select>
+          <select id="arcFilter" aria-label="Filter by story arc"><option value="all">All story arcs</option></select>
+          <select id="sortFilter" aria-label="Sort videos"><option value="oldest">Oldest first</option><option value="newest">Newest first</option></select>
+        </div>
+        <div class="archive-meta"><span id="resultsLabel">Showing all entries</span><span class="archive-legend"><i class="legend-dot purple"></i> Wemmbu <i class="legend-dot green"></i> Parrot <i class="legend-dot red"></i> Flame <i class="legend-dot gray"></i> Spoke</span></div>
+        <div id="videoList" class="video-list"></div>
+        <div id="emptyState" class="empty-state" hidden><span>⌕</span><h3>NO MATCHES FOUND</h3><p>Try another search or clear your filters.</p><button class="button button-quiet" id="clearFilters">Clear filters</button></div>
+        <p class="data-note"><b>Archive note:</b> Browse the archive in three ways: each protagonist separately, story arcs in sequence, or one chronological post feed. Use the filters to narrow any view.</p>
+      </div>
+    </section>
+
+    <section class="wrap closing">
+      <div><div class="eyebrow">THE STORY IS STILL UNFOLDING</div><h2>MORE THAN ONE<br><span>WAY TO SEE IT.</span></h2></div>
+      <a class="button button-primary" href="#timeline">Return to archive ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="footer-brand" href="#home">UU <span>UNSTABLE ARCHIVE</span></a><span>Fan-made archive · Unofficial community project</span><a href="#home">Back to top ↑</a></footer>
+  <script src="videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
